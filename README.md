@@ -1,16 +1,19 @@
 ![Aprameya Pattnaik — Software Developer working on AI agents, retrieval and secure systems](./header.svg)
 
-I build AI agents at **Politikos**. My work starts with a client’s workflow and a question — which steps can an agent handle safely, and where should a person stay in control?
+I’m a software developer at **Politikos**, where I build AI agents for client workflows. I work across Python, FastAPI, TypeScript and Next.js, from retrieval and security guardrails to the interface people use every day.
 
-I’m especially interested in how retrieval-augmented generation (RAG), security guardrails and interface design fit together.
+### [ZapCODE ↗](https://getzapcode.org/) · AI app and website builder
 
-### Selected work
+Start with a description, preview a working app, edit the generated full-stack code and deploy to Vercel. [See the project walkthrough](https://github.com/aprameya-official/ZapCODE-Showcase).
 
-| Project | What I built | Stack |
+### Selected projects
+
+| Project | What to explore | Built with |
 | :--- | :--- | :--- |
-| [Smart Bookmark](https://github.com/aprameya-official/SmartBookmarkApp) | A bookmark manager that syncs changes across open tabs in real time. | Next.js · Supabase · Tailwind CSS |
-| [TextCraftPro](https://github.com/aprameya-official/TextCraftPro) | A writing tool for checking text for plagiarism and revising its tone. | JavaScript |
-| [Personal Portfolio](https://github.com/aprameya-official/PersonalPortfolio) | A closer look at my projects and background. | TypeScript |
+| [Smart Bookmark](https://github.com/aprameya-official/SmartBookmarkApp) | How a saved link appears in another tab without a refresh. | Next.js · Supabase |
+| [ATS Precision](https://github.com/aprameya-official/ATS-Precision) | How a résumé and job description become section-by-section feedback. | React · FastAPI · MongoDB |
+| [TextCraft Pro](https://github.com/aprameya-official/TextCraftPro) | Comparing sentence rewrites and reviewing document analysis. | React · FastAPI · SQLite |
+| [Job Board](https://github.com/aprameya-official/Job-Board) | Exploring a job posting workflow with a browser-based mock API. | React · Redux Toolkit |
 
 ### Open source   ·   Hacktoberfest
 
