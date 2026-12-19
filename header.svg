@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310">
+<defs>
+<linearGradient id="sky" x2="1" y2=".4"><stop stop-color="#080f22"/><stop offset="1" stop-color="#262251"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#48f7dc"/><stop offset="1" stop-color="#a793ff"/></linearGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#8398cf" opacity=".28"/></pattern>
+</defs>
+<rect width="1200" height="310" rx="22" fill="url(#sky)"/>
+<rect width="1200" height="310" rx="22" fill="url(#grid)"/>
+<g fill="none" stroke="url(#wave)" stroke-width="1.65">
+<path d='M 715 80 C 845 375 956 -135 1198 210'/>
+<path d='M 715 84 C 845 365 956 -122 1198 207'/>
+<path d='M 715 88 C 845 355 956 -109 1198 204'/>
+<path d='M 715 92 C 845 345 956 -96 1198 201'/>
+<path d='M 715 96 C 845 335 956 -83 1198 198'/>
+<path d='M 715 100 C 845 325 956 -70 1198 195'/>
+<path d='M 715 104 C 845 315 956 -57 1198 192'/>
+<path d='M 715 108 C 845 305 956 -44 1198 189'/>
+<path d='M 715 112 C 845 295 956 -31 1198 186'/>
+<path d='M 715 116 C 845 285 956 -18 1198 183'/>
+<path d='M 715 120 C 845 275 956 -5 1198 180'/>
+<path d='M 715 124 C 845 265 956 8 1198 177'/>
+<path d='M 715 128 C 845 255 956 21 1198 174'/>
+<path d='M 715 132 C 845 245 956 34 1198 171'/>
+<path d='M 715 136 C 845 235 956 47 1198 168'/>
+<path d='M 715 140 C 845 225 956 60 1198 165'/>
+<path d='M 715 144 C 845 215 956 73 1198 162'/>
+<path d='M 715 148 C 845 205 956 86 1198 159'/>
+<path d='M 715 152 C 845 195 956 99 1198 156'/>
+<path d='M 715 156 C 845 185 956 112 1198 153'/>
+<path d='M 715 160 C 845 175 956 125 1198 150'/>
+<path d='M 715 164 C 845 165 956 138 1198 147'/>
+<path d='M 715 168 C 845 155 956 151 1198 144'/>
+<path d='M 715 172 C 845 145 956 164 1198 141'/>
+<path d='M 715 176 C 845 135 956 177 1198 138'/>
+<path d='M 715 180 C 845 125 956 190 1198 135'/>
+<path d='M 715 184 C 845 115 956 203 1198 132'/>
+<path d='M 715 188 C 845 105 956 216 1198 129'/>
+<path d='M 715 192 C 845 95 956 229 1198 126'/>
+<path d='M 715 196 C 845 85 956 242 1198 123'/>
+<path d='M 715 200 C 845 75 956 255 1198 120'/>
+<path d='M 715 204 C 845 65 956 268 1198 117'/>
+<path d='M 715 208 C 845 55 956 281 1198 114'/>
+<path d='M 715 212 C 845 45 956 294 1198 111'/>
+<path d='M 715 216 C 845 35 956 307 1198 108'/>
+<path d='M 715 220 C 845 25 956 320 1198 105'/>
+<path d='M 715 224 C 845 15 956 333 1198 102'/>
+<path d='M 715 228 C 845 5 956 346 1198 99'/>
+<path d='M 715 232 C 845 -5 956 359 1198 96'/>
+</g>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="55" y="76" fill="#67efde" font-family="monospace" font-size="18" letter-spacing="4">AP / SOFTWARE DEVELOPER</text>
+<text x="50" y="166" fill="#fbfbff" font-size="67" font-weight="bold" letter-spacing="-3">Aprameya Pattnaik</text>
+<text x="55" y="228" font-size="24" fill="#c3cdf2">AI agents   /   Retrieval   /   Secure systems</text>
+</g></svg>
