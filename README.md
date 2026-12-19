@@ -10,12 +10,17 @@ ZapCODE builds web and mobile apps from natural language, with real code and ent
 
 ### Selected projects
 
+| Live preview | Project |
+| :--- | :--- |
+| [<img src="https://raw.githubusercontent.com/aprameya-official/ATS-Precision/main/docs/preview.png" width="360" alt="ATS Precision website preview">](https://ats-precision.vercel.app/) | **[ATS Precision ↗](https://ats-precision.vercel.app/)**<br>Compare a résumé with a job description and review feedback by section.<br><br>React · FastAPI · [View source](https://github.com/aprameya-official/ATS-Precision) |
+| [<img src="https://raw.githubusercontent.com/aprameya-official/TextCraftPro/main/docs/preview.png" width="360" alt="TextCraft Pro website preview">](https://textcraftpro-pi.vercel.app/) | **[TextCraft Pro ↗](https://textcraftpro-pi.vercel.app/)**<br>Review highlighted passages and compare suggested rewrites with the original text.<br><br>React · FastAPI · [View source](https://github.com/aprameya-official/TextCraftPro) |
+| [<img src="https://raw.githubusercontent.com/aprameya-official/SmartBookmarkApp/main/docs/preview.png" width="360" alt="Smart Bookmark website preview">](https://smartbookmark-aprameya.vercel.app/) | **[Smart Bookmark ↗](https://smartbookmark-aprameya.vercel.app/)**<br>Save and organize links in a private collection stored in your browser.<br><br>Next.js · Browser storage · [View source](https://github.com/aprameya-official/SmartBookmarkApp) |
+
+### More projects
+
 | Project | What to explore | Built with |
 | :--- | :--- | :--- |
 | [Personal portfolio](https://aprameya-portfolio.vercel.app/) | My projects, skills and background. [View source](https://github.com/aprameya-official/PersonalPortfolio) | Next.js · TypeScript |
-| [Smart Bookmark](https://smartbookmark-aprameya.vercel.app/) | How a saved link appears in another tab without a refresh. [View source](https://github.com/aprameya-official/SmartBookmarkApp) | Next.js · Browser storage |
-| [ATS Precision](https://ats-precision.vercel.app/) | How a résumé and job description become section-by-section feedback. [View source](https://github.com/aprameya-official/ATS-Precision) | React · FastAPI |
-| [TextCraft Pro](https://textcraftpro-pi.vercel.app/) | Comparing sentence rewrites and reviewing document analysis. [View source](https://github.com/aprameya-official/TextCraftPro) | React · FastAPI |
 | [Job Board](https://github.com/aprameya-official/Job-Board) | Exploring a job posting workflow with a browser-based mock API. | React · Redux Toolkit |
 
 ### Open source   ·   Hacktoberfest
