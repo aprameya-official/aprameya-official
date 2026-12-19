@@ -23,6 +23,39 @@ ZapCODE builds web and mobile apps from natural language, with real code and ent
 | [Personal portfolio](https://aprameya-portfolio.vercel.app/) | My projects, skills and background. [View source](https://github.com/aprameya-official/PersonalPortfolio) | Next.js · TypeScript |
 | [Job Board](https://github.com/aprameya-official/Job-Board) | Exploring a job posting workflow with a browser-based mock API. | React · Redux Toolkit |
 
+### Skills and tools
+
+I build APIs in Python and TypeScript and use React and Next.js for the parts people see. When I’m working on search, I test what comes back and check who can read it.
+
+| Area | Skills and tools |
+| :--- | :--- |
+| Languages | Python, TypeScript, JavaScript (ES6+), Java, SQL, HTML5, CSS3 |
+| Front end | React, Next.js, Tailwind CSS, Framer Motion |
+| Back end | Node.js, FastAPI, Spring Boot, Spring Security, REST APIs |
+| AI and retrieval | AI agents, retrieval-augmented generation (RAG), tool calling, MCP, AG-UI, embeddings, vector search, Firecrawl, model evaluations |
+| Models and APIs | OpenAI, Anthropic Claude, Google Gemini, OpenRouter, Vercel AI Gateway |
+| Databases | PostgreSQL, Supabase, MySQL, Prisma, pgvector, PGlite, Upstash Redis |
+| Cloud and storage | Google Cloud, Google Cloud Console, Vercel, Cloudflare, Cloudflare R2, AWS EC2, AWS SDK for S3, Linux |
+| Search visibility | Technical SEO for Google and Bing, Google Search Console, Bing Webmaster Tools |
+
+<details>
+<summary>More tools I use for development, testing and integrations</summary>
+
+| Area | Skills and tools |
+| :--- | :--- |
+| Development | Git, GitHub, GitLab, VS Code, MySQL Workbench |
+| Background jobs and APIs | Inngest, webhooks, GraphQL, server-sent events, Zod |
+| Sign-in and security | Better Auth, OAuth, passkeys, Supabase Auth, Arcjet, Cloudflare Turnstile |
+| Code editors and sandboxes | CodeMirror, Sandpack, xterm.js, E2B, Babel parser, Sucrase |
+| UI components | Radix UI, Base UI, React Hook Form, React Router, TanStack Virtual, Lucide, Hugeicons |
+| Graphics and motion | Three.js, OGL, GSAP, Lottie, Lenis, D3.js, Recharts, Sharp |
+| Build and release | Docker, Docker Compose, GitHub Actions, Vite, esbuild, PostCSS, ESLint |
+| Testing | Vitest, Playwright, Puppeteer, axe-core, cross-browser and accessibility testing |
+| Payments and messaging | Stripe, Razorpay, Resend, Nodemailer, Twilio Verify |
+| Service integrations | GitHub API, GitLab API, Vercel API, Figma, Linear, Sentry |
+
+</details>
+
 ### Open source   ·   Hacktoberfest
 
 I completed Hacktoberfest in **2020** and **2021**. Seven of my pull requests received the `hacktoberfest-accepted` label, including contributions to [Number Guess Game](https://github.com/ArshadAman/Number_Guess_game/pull/1) and [Morse Code](https://github.com/ArshadAman/Morse_Code/pull/3).
