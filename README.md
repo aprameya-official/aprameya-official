@@ -14,6 +14,6 @@ I’m especially interested in how retrieval-augmented generation (RAG), securit
 
 ### Open source   ·   Hacktoberfest
 
-I participated in **2020** and **2021**. Seven of my pull requests received the `hacktoberfest-accepted` label, including contributions to [Number Guess Game](https://github.com/ArshadAman/Number_Guess_game/pull/1) and [Morse Code](https://github.com/ArshadAman/Morse_Code/pull/3).
+I completed Hacktoberfest in **2020** and **2021**. Seven of my pull requests received the `hacktoberfest-accepted` label, including contributions to [Number Guess Game](https://github.com/ArshadAman/Number_Guess_game/pull/1) and [Morse Code](https://github.com/ArshadAman/Morse_Code/pull/3).
 
-[View all seven pull requests ↗](https://github.com/search?q=author%3Aaprameya-official+is%3Apr+label%3Ahacktoberfest-accepted&type=pull)　 ·　 [Connect on LinkedIn ↗](https://www.linkedin.com/in/aprameya-pattnaik-a27943174/)
+[2020 badge on DEV ↗](https://dev.to/apremeya) · [All seven pull requests ↗](https://github.com/search?q=author%3Aaprameya-official+is%3Apr+label%3Ahacktoberfest-accepted&type=pull)　 ·　 [Connect on LinkedIn ↗](https://www.linkedin.com/in/aprameya-pattnaik-a27943174/)
