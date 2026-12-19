@@ -13,9 +13,9 @@ ZapCODE builds web and mobile apps from natural language, with real code and ent
 | Project | What to explore | Built with |
 | :--- | :--- | :--- |
 | [Personal portfolio](https://aprameya-portfolio.vercel.app/) | My projects, skills and background. [View source](https://github.com/aprameya-official/PersonalPortfolio) | Next.js · TypeScript |
-| [Smart Bookmark](https://github.com/aprameya-official/SmartBookmarkApp) | How a saved link appears in another tab without a refresh. | Next.js · Supabase |
-| [ATS Precision](https://github.com/aprameya-official/ATS-Precision) | How a résumé and job description become section-by-section feedback. | React · FastAPI · MongoDB |
-| [TextCraft Pro](https://github.com/aprameya-official/TextCraftPro) | Comparing sentence rewrites and reviewing document analysis. | React · FastAPI · SQLite |
+| [Smart Bookmark](https://smartbookmark-aprameya.vercel.app/) | How a saved link appears in another tab without a refresh. [View source](https://github.com/aprameya-official/SmartBookmarkApp) | Next.js · Browser storage |
+| [ATS Precision](https://ats-precision.vercel.app/) | How a résumé and job description become section-by-section feedback. [View source](https://github.com/aprameya-official/ATS-Precision) | React · FastAPI |
+| [TextCraft Pro](https://textcraftpro-pi.vercel.app/) | Comparing sentence rewrites and reviewing document analysis. [View source](https://github.com/aprameya-official/TextCraftPro) | React · FastAPI |
 | [Job Board](https://github.com/aprameya-official/Job-Board) | Exploring a job posting workflow with a browser-based mock API. | React · Redux Toolkit |
 
 ### Open source   ·   Hacktoberfest
