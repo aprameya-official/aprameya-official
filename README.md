@@ -6,10 +6,13 @@ I’m a software developer at **Politikos**, where I build AI agents for client 
 
 Start with a description, preview a working app, edit the generated full-stack code and deploy to Vercel. [See the project walkthrough](https://github.com/aprameya-official/ZapCODE-Showcase).
 
+[![ZapCODE live homepage — Build clean apps, go live in minutes](https://raw.githubusercontent.com/aprameya-official/ZapCODE-Showcase/main/cover.png)](https://getzapcode.org/)
+
 ### Selected projects
 
 | Project | What to explore | Built with |
 | :--- | :--- | :--- |
+| [Personal portfolio](https://aprameya-portfolio.vercel.app/) | My projects, skills and background. [View source](https://github.com/aprameya-official/PersonalPortfolio) | Next.js · TypeScript |
 | [Smart Bookmark](https://github.com/aprameya-official/SmartBookmarkApp) | How a saved link appears in another tab without a refresh. | Next.js · Supabase |
 | [ATS Precision](https://github.com/aprameya-official/ATS-Precision) | How a résumé and job description become section-by-section feedback. | React · FastAPI · MongoDB |
 | [TextCraft Pro](https://github.com/aprameya-official/TextCraftPro) | Comparing sentence rewrites and reviewing document analysis. | React · FastAPI · SQLite |
