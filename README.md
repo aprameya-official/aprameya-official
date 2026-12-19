@@ -6,7 +6,7 @@ I’m a software developer at **Politikos**, where I build AI agents for client 
 
 Start with a description, preview a working app, edit the generated full-stack code and deploy to Vercel. [See the project walkthrough](https://github.com/aprameya-official/ZapCODE-Showcase).
 
-[![ZapCODE live homepage — Build clean apps, go live in minutes](https://raw.githubusercontent.com/aprameya-official/ZapCODE-Showcase/main/cover.png)](https://getzapcode.org/)
+[![ZapCODE live homepage — Build custom apps, go live in minutes](https://raw.githubusercontent.com/aprameya-official/ZapCODE-Showcase/main/cover.png?v=aa837a5)](https://getzapcode.org/)
 
 ### Selected projects
 
