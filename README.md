@@ -27,4 +27,6 @@ ZapCODE builds web and mobile apps from natural language, with real code and ent
 
 I completed Hacktoberfest in **2020** and **2021**. Seven of my pull requests received the `hacktoberfest-accepted` label, including contributions to [Number Guess Game](https://github.com/ArshadAman/Number_Guess_game/pull/1) and [Morse Code](https://github.com/ArshadAman/Morse_Code/pull/3).
 
+[![Aprameya Pattnaik on DEV — Hacktoberfest 2020 and 2021](./hacktoberfest.png)](https://dev.to/apremeya)
+
 [2020 badge on DEV ↗](https://dev.to/apremeya) · [All seven pull requests ↗](https://github.com/search?q=author%3Aaprameya-official+is%3Apr+label%3Ahacktoberfest-accepted&type=pull)　 ·　 [Connect on LinkedIn ↗](https://www.linkedin.com/in/aprameya-pattnaik-a27943174/)
