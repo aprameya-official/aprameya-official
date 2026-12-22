@@ -13,8 +13,8 @@ ZapCODE builds web and mobile apps from natural language, with real code and ent
 | Live preview | Project |
 | :--- | :--- |
 | [<img src="./previews/ATS-Precision.png" width="360" alt="ATS Precision website preview">](https://ats-precision.vercel.app/) | **[ATS Precision ↗](https://ats-precision.vercel.app/)**<br>Compare a résumé with a job description and review feedback by section.<br><br>React · FastAPI · [View source](https://github.com/aprameya-official/ATS-Precision) |
-| [<img src="./previews/TextCraftPro.png" width="360" alt="TextCraft Pro website preview">](https://textcraftpro-pi.vercel.app/) | **[TextCraft Pro ↗](https://textcraftpro-pi.vercel.app/)**<br>Review highlighted passages and compare suggested rewrites with the original text.<br><br>React · FastAPI · [View source](https://github.com/aprameya-official/TextCraftPro) |
-| [<img src="./previews/SmartBookmarkApp.png" width="360" alt="Smart Bookmark website preview">](https://smartbookmark-aprameya.vercel.app/) | **[Smart Bookmark ↗](https://smartbookmark-aprameya.vercel.app/)**<br>Save and organize links in a private collection stored in your browser.<br><br>Next.js · Browser storage · [View source](https://github.com/aprameya-official/SmartBookmarkApp) |
+| [<img src="./previews/TextCraftPro.png" width="360" alt="TextCraftPro website preview">](https://textcraftpro-pi.vercel.app/) | **[TextCraftPro ↗](https://textcraftpro-pi.vercel.app/)**<br>Review highlighted passages and compare suggested rewrites with the original text.<br><br>React · FastAPI · [View source](https://github.com/aprameya-official/TextCraftPro) |
+| [<img src="./previews/SmartBookmarkApp.png" width="360" alt="SmartBookmark website preview">](https://smartbookmark-aprameya.vercel.app/) | **[SmartBookmark ↗](https://smartbookmark-aprameya.vercel.app/)**<br>Sync private bookmarks across tabs with Supabase Realtime. The public demo stores links in your browser.<br><br>Next.js · Supabase · [View source](https://github.com/aprameya-official/SmartBookmarkApp) |
 | [<img src="./previews/Odia-Clinical-NER.webp" width="360" alt="Odia Clinical NER website preview">](https://odia-clinical-ner.vercel.app/) | **[Odia Clinical NER ↗](https://odia-clinical-ner.vercel.app/)**<br>Annotate Odia clinical text, export BIO tags and explore model results.<br><br>Python · PyTorch · [View source](https://github.com/aprameya-official/Odia-Clinical-NER) |
 | [<img src="./previews/HospitalManagement.webp" width="360" alt="Hospital Management website preview">](https://wardline-aprameya.vercel.app/) | **[Hospital Management ↗](https://wardline-aprameya.vercel.app/)**<br>Schedule appointments, flag booking conflicts and track patient visits in the Wardline demo.<br><br>Java · Spring Boot · [View source](https://github.com/aprameya-official/HospitalManagement) |
 
@@ -22,8 +22,7 @@ ZapCODE builds web and mobile apps from natural language, with real code and ent
 
 | Project | What to explore | Built with |
 | :--- | :--- | :--- |
-| [Personal portfolio](https://aprameya-portfolio.vercel.app/) | My projects, skills and background. [View source](https://github.com/aprameya-official/PersonalPortfolio) | Next.js · TypeScript |
-| [Job Board](https://github.com/aprameya-official/Job-Board) | Exploring a job posting workflow with a browser-based mock API. | React · Redux Toolkit |
+| [Personal portfolio](https://aprameya-portfolio.vercel.app/) | My projects, skills and background. [View source](https://github.com/aprameya-official/PersonalPortfolio) | Preact · TypeScript · Vite · Tailwind CSS · Three.js |
 
 ### Skills and tools
 
@@ -64,4 +63,4 @@ I contributed to Hacktoberfest in **2020** and **2021**.
 
 [![Aprameya Pattnaik on DEV — Hacktoberfest 2020 and 2021](./hacktoberfest.png)](https://dev.to/apremeya)
 
-[2020 badge on DEV ↗](https://dev.to/apremeya)　 ·　 [Connect on LinkedIn ↗](https://www.linkedin.com/in/aprameya-pattnaik-a27943174/)
+[2020 badge on DEV ↗](https://dev.to/apremeya)　 ·　 [Connect on LinkedIn ↗](https://www.linkedin.com/in/aprameyapattnaik/)
