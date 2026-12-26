@@ -4,7 +4,7 @@ I’m a software developer at **Politikos**, where I build AI agents for client 
 
 ### [ZapCODE ↗](https://getzapcode.org/) · AI app and website builder
 
-ZapCODE builds web and mobile apps from natural language, with real code and enterprise security. [See the project walkthrough](https://github.com/aprameya-official/ZapCODE-Showcase).
+ZapCODE builds web and mobile apps from natural language, with real code and enterprise security. [View ZapCODE-Showcase](https://github.com/aprameya-official/ZapCODE-Showcase).
 
 [![ZapCODE live homepage — Build custom apps, go live in minutes](https://raw.githubusercontent.com/aprameya-official/ZapCODE-Showcase/main/cover.png?v=aa837a5)](https://getzapcode.org/)
 
@@ -12,11 +12,11 @@ ZapCODE builds web and mobile apps from natural language, with real code and ent
 
 | Live preview | Project |
 | :--- | :--- |
-| [<img src="./previews/ATS-Precision-live.svg?v=2" width="360" alt="ATS Precision resume checker and sample report">](https://ats-precision.vercel.app/) | **[ATS Precision ↗](https://ats-precision.vercel.app/)**<br>Compare a résumé with a job listing and see which skills match. Run 27 checks, refine your headline and practice interview answers based on your experience.<br><br>React · FastAPI · [View source](https://github.com/aprameya-official/ATS-Precision) |
-| [<img src="./previews/TextCraftPro-live.svg?v=2" width="360" alt="TextCraftPro AI Humanizer with tone controls and writing editor">](https://textcraftpro-pi.vercel.app/) | **[TextCraftPro ↗](https://textcraftpro-pi.vercel.app/)**<br>Turn a scanned page into an editable draft. Try six writing tones, compare versions side by side and check whether a rewrite changed numbers or links.<br><br>React · FastAPI · [View source](https://github.com/aprameya-official/TextCraftPro) |
-| [<img src="./previews/SmartBookmark-live.svg?v=2" width="360" alt="SmartBookmark homepage with a bookmark collection preview">](https://smartbookmark-aprameya.vercel.app/) | **[SmartBookmark ↗](https://smartbookmark-aprameya.vercel.app/)**<br>Sync private bookmarks across tabs with Supabase Realtime. The public demo stores links in your browser.<br><br>Next.js · Supabase · [View source](https://github.com/aprameya-official/SmartBookmarkApp) |
+| [<img src="./previews/ATS-Precision-live.svg?v=2" width="360" alt="ATS Precision resume checker and sample report">](https://ats-precision.vercel.app/) | **[ATS Precision ↗](https://ats-precision.vercel.app/)**<br>Compare a résumé with a job listing and see which skills match. Run 27 checks, refine your headline and practice interview answers based on your experience.<br><br>React · FastAPI · [Open app ↗](https://ats-precision.vercel.app/) |
+| [<img src="./previews/TextCraftPro-live.svg?v=2" width="360" alt="TextCraftPro AI Humanizer with tone controls and writing editor">](https://textcraftpro-pi.vercel.app/) | **[TextCraftPro ↗](https://textcraftpro-pi.vercel.app/)**<br>Turn a scanned page into an editable draft. Try six writing tones, compare versions side by side and check whether a rewrite changed numbers or links.<br><br>React · FastAPI · [Open app ↗](https://textcraftpro-pi.vercel.app/) |
+| [<img src="./previews/SmartBookmark-live.svg?v=2" width="360" alt="SmartBookmark homepage with a bookmark collection preview">](https://smartbookmark-aprameya.vercel.app/) | **[SmartBookmark ↗](https://smartbookmark-aprameya.vercel.app/)**<br>Group links into collections, find them by title or domain and sync your library across devices.<br><br>Next.js · Neon PostgreSQL · [Open app ↗](https://smartbookmark-aprameya.vercel.app/) |
 | [<img src="./previews/OdiaNER-live.svg?v=2" width="360" alt="Odia Clinical NER annotation lab with highlighted clinical entities">](https://odia-clinical-ner.vercel.app/) | **[Odia Clinical NER ↗](https://odia-clinical-ner.vercel.app/)**<br>Annotate Odia clinical text, export BIO tags and explore model results.<br><br>Python · PyTorch · [View source](https://github.com/aprameya-official/Odia-Clinical-NER) |
-| [<img src="./previews/Wardline-live.svg?v=2" width="360" alt="Wardline clinic scheduling homepage with appointment planner">](https://wardline-aprameya.vercel.app/) | **[Wardline HMS ↗](https://wardline-aprameya.vercel.app/)**<br>Schedule appointments, flag booking conflicts and track patient visits in the Wardline demo.<br><br>Java · Spring Boot · [View source](https://github.com/aprameya-official/Wardline-HMS) |
+| [<img src="./previews/Wardline-live.svg?v=2" width="360" alt="Wardline clinic scheduling homepage with appointment planner">](https://wardline-aprameya.vercel.app/) | **[Wardline HMS ↗](https://wardline-aprameya.vercel.app/)**<br>Plan appointments around doctor shifts, check for scheduling conflicts and follow the patient queue from arrival to checkout.<br><br>Preact · Node.js · PostgreSQL · [Open app ↗](https://wardline-aprameya.vercel.app/) |
 
 ### More projects
 
