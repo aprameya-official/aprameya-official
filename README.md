@@ -1,6 +1,12 @@
 ![Aprameya Pattnaik — Software Developer working on AI agents, retrieval and secure systems](./header.svg)
 
-I’m a software developer at **Politikos**, where I build AI agents for client workflows. I work across Python, FastAPI, TypeScript and Next.js, from retrieval and security guardrails to the interface people use every day.
+### I build AI products that ship — and stay secure.
+
+Software developer at **Politikos**, building AI agents for real client workflows. My sweet spot is the full path: retrieval that finds the right context, guardrails that keep it safe, and an interface people actually enjoy using.
+
+`Python` · `FastAPI` · `TypeScript` · `Next.js` · `RAG` · `AI Agents`
+
+> **How I work:** small, verifiable steps · measure before optimising · security by default, not by patch
 
 ### [ZapCODE ↗](https://getzapcode.org/) · AI app and website builder
 
@@ -59,7 +65,9 @@ I build APIs in Python and TypeScript and use React and Next.js for the parts pe
 
 ### Open source   ·   Hacktoberfest
 
-I contributed to Hacktoberfest in **2020** and **2021**.
+![Hacktoberfest 2020](https://img.shields.io/badge/Hacktoberfest-2020-ff7518?style=for-the-badge&logo=digitalocean&logoColor=white) ![Hacktoberfest 2021](https://img.shields.io/badge/Hacktoberfest-2021-ff7518?style=for-the-badge&logo=digitalocean&logoColor=white)
+
+Accepted in **2020** and **2021** — swag received, DEV badge awarded.
 
 [![Aprameya Pattnaik on DEV — Hacktoberfest 2020 and 2021](./hacktoberfest.png)](https://dev.to/apremeya)
 
