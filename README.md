@@ -69,6 +69,6 @@ I build APIs in Python and TypeScript and use React and Next.js for the parts pe
 
 Accepted in **2020** and **2021** — swag received, DEV badge awarded.
 
-[DEV profile — Hacktoberfest 2020 & 2021 badges ↗](https://dev.to/apremeya)
+[![Aprameya Pattnaik on DEV — Hacktoberfest 2020 and 2021 badges](./dev-profile.svg)](https://dev.to/apremeya)
 
 [Badges on DEV ↗](https://dev.to/apremeya)　 ·　 [Connect on LinkedIn ↗](https://www.linkedin.com/in/aprameyapattnaik/)
