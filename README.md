@@ -1,6 +1,6 @@
 <div align="center">
 
-![Aprameya Pattnaik — Software Developer building AI agents, RAG, and secure systems](./header.svg?v=2)
+![Aprameya Pattnaik — Software Developer building AI agents, RAG, and secure systems](./header.svg?v=3)
 
 <br/>
 
@@ -16,7 +16,7 @@ Software developer at **Politikos**, building AI agents for real client workflow
 
 > **Engineering ethos:** small, verifiable steps · measure before optimizing · security by default, not by patch
 
-![section divider](./divider.svg)
+![section divider](./divider.svg?v=3)
 
 ## 🚀 Featured Flagship · [ZapCODE](https://getzapcode.org/)
 
@@ -30,7 +30,7 @@ AI app and website builder that turns plain-language ideas into working web and 
 ![Showcase](https://img.shields.io/badge/Overview-ZapCODE--Showcase-161b22?style=flat-square&logo=github&logoColor=white)
 &nbsp;·&nbsp; **[View Showcase ↗](https://github.com/aprameya-official/ZapCODE-Showcase)**
 
-![section divider](./divider.svg)
+![section divider](./divider.svg?v=3)
 
 ## 🛠️ Live Products & Engineering Labs
 
@@ -240,11 +240,11 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   </tr>
 </table>
 
-![section divider](./divider.svg)
+![section divider](./divider.svg?v=3)
 
 ## ⚡ Tech Stack
 
-![Animated core tech stack ribbon](./tech-marquee.svg)
+![Animated core tech stack ribbon](./tech-marquee.svg?v=3)
 
 <br/>
 
@@ -275,7 +275,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
 
 </details>
 
-![section divider](./divider.svg)
+![section divider](./divider.svg?v=3)
 
 ## 🎃 Open Source · Hacktoberfest
 
@@ -289,6 +289,6 @@ Accepted contributor in **2020** and **2021** — swag earned, DEV badges awarde
 
 <br/>
 
-![Build ethos footer](./footer.svg)
+![Build ethos footer](./footer.svg?v=3)
 
 </div>
