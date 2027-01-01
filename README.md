@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://aprameya-portfolio.vercel.app/"><img src="./btn-portfolio.svg?v=6" alt="Portfolio — aprameya-portfolio.vercel.app" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/aprameyapattnaik/"><img src="./btn-linkedin.svg?v=6" alt="LinkedIn — in/aprameyapattnaik" /></a>&nbsp;&nbsp;<a href="https://dev.to/apremeya"><img src="./btn-dev.svg?v=6" alt="DEV — Hacktoberfest Badges" /></a>
+<a href="https://aprameya-portfolio.vercel.app/"><img src="./btn-portfolio.svg?v=7" alt="Portfolio — aprameya-portfolio.vercel.app" /></a>&nbsp;<a href="https://www.linkedin.com/in/aprameyapattnaik/"><img src="./btn-linkedin.svg?v=7" alt="LinkedIn — in/aprameyapattnaik" /></a>&nbsp;<a href="https://dev.to/apremeya"><img src="./btn-dev.svg?v=7" alt="DEV Profile — Hacktoberfest 2020 &amp; 2021" /></a>
 
 </div>
 
@@ -14,7 +14,7 @@ Software developer at **Politikos**, building AI agents for real client workflow
 
 > **Engineering ethos:** small, verifiable steps · measure before optimizing · security by default, not by patch
 
----
+![section divider](./divider.svg?v=7)
 
 ## Featured Flagship · [ZapCODE](https://getzapcode.org/)
 
@@ -28,7 +28,7 @@ AI app and website builder that turns plain-language ideas into working web and 
 ![Showcase](https://img.shields.io/badge/Overview-ZapCODE--Showcase-161b22?style=flat-square&logo=github&logoColor=white)
 &nbsp;·&nbsp; **[View Showcase ↗](https://github.com/aprameya-official/ZapCODE-Showcase)**
 
----
+![section divider](./divider.svg?v=7)
 
 ## Live Products & Engineering Labs
 
@@ -38,7 +38,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://logic-arena-chi.vercel.app/">
-        <img src="./previews/logic-arena-live.png" width="380" alt="Logic Arena homepage preview" />
+        <img src="./previews/logic-arena-card.svg?v=7" width="390" alt="Logic Arena homepage preview" />
       </a>
     </td>
     <td valign="top">
@@ -69,7 +69,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://ats-precision.vercel.app/">
-        <img src="./previews/ats-precision-live.png" width="380" alt="ATS Precision résumé checker preview" />
+        <img src="./previews/ats-precision-card.svg?v=7" width="390" alt="ATS Precision résumé checker preview" />
       </a>
     </td>
     <td valign="top">
@@ -98,7 +98,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://textcraftpro-pi.vercel.app/">
-        <img src="./previews/textcraftpro-live.png" width="380" alt="TextCraftPro AI writing workspace preview" />
+        <img src="./previews/textcraftpro-card.svg?v=7" width="390" alt="TextCraftPro AI writing workspace preview" />
       </a>
     </td>
     <td valign="top">
@@ -127,7 +127,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://smartbookmark-aprameya.vercel.app/">
-        <img src="./previews/smartbookmark-live.png" width="380" alt="SmartBookmark homepage preview" />
+        <img src="./previews/smartbookmark-card.svg?v=7" width="390" alt="SmartBookmark homepage preview" />
       </a>
     </td>
     <td valign="top">
@@ -156,7 +156,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://wardline-aprameya.vercel.app/">
-        <img src="./previews/wardline-live.png" width="380" alt="Wardline HMS clinic scheduling preview" />
+        <img src="./previews/wardline-card.svg?v=7" width="390" alt="Wardline HMS clinic scheduling preview" />
       </a>
     </td>
     <td valign="top">
@@ -186,7 +186,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://odia-clinical-ner.vercel.app/">
-        <img src="./previews/odia-clinical-ner-live.png" width="380" alt="Odia Clinical NER annotation lab preview" />
+        <img src="./previews/odia-clinical-ner-card.svg?v=7" width="390" alt="Odia Clinical NER annotation lab preview" />
       </a>
     </td>
     <td valign="top">
@@ -213,7 +213,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://aprameya-portfolio.vercel.app/">
-        <img src="./previews/portfolio-live.png" width="380" alt="Aprameya Pattnaik personal portfolio preview" />
+        <img src="./previews/portfolio-card.svg?v=7" width="390" alt="Aprameya Pattnaik personal portfolio preview" />
       </a>
     </td>
     <td valign="top">
@@ -238,7 +238,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   </tr>
 </table>
 
----
+![section divider](./divider.svg?v=7)
 
 ## Tech Stack
 
@@ -247,7 +247,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
 <br/>
 
 | Area | Skills &amp; Tools |
-| :--- | :--- |
+| :![section divider](./divider.svg?v=7) | :![section divider](./divider.svg?v=7) |
 | **Languages** | Python, TypeScript, JavaScript (ES6+), Java, SQL, HTML5, CSS3 |
 | **Front end** | React, Next.js, Preact, Tailwind CSS, Framer Motion, Three.js |
 | **Back end** | Node.js, FastAPI, Express, Spring Boot, Spring Security, REST APIs |
@@ -261,7 +261,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
 <summary><b>More tools for development, security, motion &amp; integrations</b></summary>
 
 | Area | Skills &amp; Tools |
-| :--- | :--- |
+| :![section divider](./divider.svg?v=7) | :![section divider](./divider.svg?v=7) |
 | Development | Git, GitHub, GitLab, VS Code, MySQL Workbench |
 | Background jobs &amp; APIs | Inngest, webhooks, GraphQL, server-sent events, Zod |
 | Sign-in &amp; security | Better Auth, OAuth, passkeys, Supabase Auth, Neon Auth, Arcjet, Cloudflare Turnstile |
@@ -273,7 +273,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
 
 </details>
 
----
+![section divider](./divider.svg?v=7)
 
 ## Open Source · Hacktoberfest
 
@@ -283,7 +283,7 @@ Accepted contributor in **2020** and **2021** — swag earned, DEV badges awarde
 
 [![Aprameya Pattnaik on DEV — Hacktoberfest 2020 and 2021 badges](./dev-profile.svg)](https://dev.to/apremeya)
 
----
+![section divider](./divider.svg?v=7)
 
 <p align="center">
   <sub><b>Aprameya Pattnaik</b> &nbsp;·&nbsp; Small, verifiable steps &nbsp;·&nbsp; Measure before optimizing &nbsp;·&nbsp; Security by default</sub><br/>

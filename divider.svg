@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="20" viewBox="0 0 1200 20" aria-hidden="true">
+  <defs>
+    <filter id="softGlow" x="-10%" y="-200%" width="120%" height="500%">
+      <feGaussianBlur stdDeviation="2.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#10b981" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#818cf8" stop-opacity="0.95"/>
+      <stop offset="80%" stop-color="#22d3ee" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .glide { animation: pass 4.8s ease-in-out infinite; }
+      @keyframes pass { 0% { transform: translateX(-340px); } 100% { transform: translateX(1200px); } }
+      @media (prefers-reduced-motion: reduce) { .glide { animation: none; transform: translateX(430px); } }
+    </style>
+  </defs>
+  <rect x="0" y="9.5" width="1200" height="1" fill="#1f2937"/>
+  <rect class="glide" x="0" y="8.5" width="340" height="3" rx="1.5" fill="url(#beam)" filter="url(#softGlow)"/>
+</svg>
