@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-label="Small verifiable steps, measure before optimizing, security by default">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070b1a"/>
+      <stop offset="50%" stop-color="#141b3d"/>
+      <stop offset="100%" stop-color="#221540"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#48f7dc" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#a793ff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ff7518" stop-opacity="0.28"/>
+    </linearGradient>
+    <clipPath id="fc">
+      <rect width="1200" height="92" rx="16"/>
+    </clipPath>
+    <style>
+      .wave { animation: drift 7s ease-in-out infinite alternate; }
+      @keyframes drift { from { transform: translateX(0px); } to { transform: translateX(-80px); } }
+      @media (prefers-reduced-motion: reduce) { .wave { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#fc)">
+    <rect width="1200" height="92" fill="url(#fbg)"/>
+    <path class="wave" d="M-40 62 Q120 26 280 56 T600 54 T920 56 T1240 48 L1320 92 L-40 92 Z" fill="url(#waveGrad)"/>
+    <text x="600" y="42" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" letter-spacing="1.6" fill="#48f7dc">SMALL, VERIFIABLE STEPS  ·  MEASURE BEFORE OPTIMIZING  ·  SECURITY BY DEFAULT</text>
+    <text x="600" y="68" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" fill="#c9d4f2">Thanks for stopping by — let’s build something worth shipping.</text>
+  </g>
+</svg>
