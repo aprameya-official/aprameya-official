@@ -1,10 +1,10 @@
 <div align="center">
 
-![Aprameya Pattnaik — Software Developer building AI agents, RAG, and secure systems](./header.svg?v=5)
+![Aprameya Pattnaik — Software Developer building AI agents, RAG, and secure systems](./header.svg?v=6)
 
 <br/>
 
-<a href="https://aprameya-portfolio.vercel.app/"><img src="./btn-portfolio.svg?v=5" alt="Portfolio — aprameya-portfolio.vercel.app" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/aprameyapattnaik/"><img src="./btn-linkedin.svg?v=5" alt="LinkedIn — in/aprameyapattnaik" /></a>&nbsp;&nbsp;<a href="https://dev.to/apremeya"><img src="./btn-dev.svg?v=5" alt="DEV — Hacktoberfest Badges" /></a>
+<a href="https://aprameya-portfolio.vercel.app/"><img src="./btn-portfolio.svg?v=6" alt="Portfolio — aprameya-portfolio.vercel.app" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/aprameyapattnaik/"><img src="./btn-linkedin.svg?v=6" alt="LinkedIn — in/aprameyapattnaik" /></a>&nbsp;&nbsp;<a href="https://dev.to/apremeya"><img src="./btn-dev.svg?v=6" alt="DEV — Hacktoberfest Badges" /></a>
 
 </div>
 
@@ -14,9 +14,9 @@ Software developer at **Politikos**, building AI agents for real client workflow
 
 > **Engineering ethos:** small, verifiable steps · measure before optimizing · security by default, not by patch
 
-![section divider](./divider.svg?v=5)
+---
 
-## 🚀 Featured Flagship · [ZapCODE](https://getzapcode.org/)
+## Featured Flagship · [ZapCODE](https://getzapcode.org/)
 
 AI app and website builder that turns plain-language ideas into working web and mobile apps with real code, live preview, visual editing, and enterprise security.
 
@@ -28,9 +28,9 @@ AI app and website builder that turns plain-language ideas into working web and 
 ![Showcase](https://img.shields.io/badge/Overview-ZapCODE--Showcase-161b22?style=flat-square&logo=github&logoColor=white)
 &nbsp;·&nbsp; **[View Showcase ↗](https://github.com/aprameya-official/ZapCODE-Showcase)**
 
-![section divider](./divider.svg?v=5)
+---
 
-## 🛠️ Live Products & Engineering Labs
+## Live Products & Engineering Labs
 
 Fresh live captures of every deployed app — expand any card's highlights for the full feature breakdown.
 
@@ -238,11 +238,11 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   </tr>
 </table>
 
-![section divider](./divider.svg?v=5)
+---
 
-## ⚡ Tech Stack
+## Tech Stack
 
-![Animated core tech stack ribbon](./tech-marquee.svg?v=5)
+![Core stack icons: Python, TypeScript, Next.js, FastAPI, React, Postgres, AI Agents, RAG, PyTorch, Spring, Docker, Vercel](./tech-strip.svg?v=6)
 
 <br/>
 
@@ -273,9 +273,9 @@ Fresh live captures of every deployed app — expand any card's highlights for t
 
 </details>
 
-![section divider](./divider.svg?v=5)
+---
 
-## 🎃 Open Source · Hacktoberfest
+## Open Source · Hacktoberfest
 
 ![Hacktoberfest 2020](https://img.shields.io/badge/Hacktoberfest-2020-ff7518?style=for-the-badge&logo=digitalocean&logoColor=white) ![Hacktoberfest 2021](https://img.shields.io/badge/Hacktoberfest-2021-ff7518?style=for-the-badge&logo=digitalocean&logoColor=white)
 
@@ -283,10 +283,9 @@ Accepted contributor in **2020** and **2021** — swag earned, DEV badges awarde
 
 [![Aprameya Pattnaik on DEV — Hacktoberfest 2020 and 2021 badges](./dev-profile.svg)](https://dev.to/apremeya)
 
-<div align="center">
+---
 
-<br/>
-
-![Build ethos footer](./footer.svg?v=5)
-
-</div>
+<p align="center">
+  <sub><b>Aprameya Pattnaik</b> &nbsp;·&nbsp; Small, verifiable steps &nbsp;·&nbsp; Measure before optimizing &nbsp;·&nbsp; Security by default</sub><br/>
+  <sub><a href="https://aprameya-portfolio.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/aprameyapattnaik/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://dev.to/apremeya">DEV</a> &nbsp;·&nbsp; <a href="https://github.com/aprameya-official">GitHub</a></sub>
+</p>
