@@ -1,16 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="12" viewBox="0 0 1200 12" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="16" viewBox="0 0 1200 16" aria-hidden="true">
   <defs>
-    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8b949e" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#8b949e" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#8b949e" stop-opacity="0"/>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#10b981" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#818cf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
     </linearGradient>
     <style>
-      .glide { animation: slide 6.5s ease-in-out infinite; }
-      @keyframes slide { 0% { transform: translateX(-240px); } 100% { transform: translateX(1200px); } }
-      @media (prefers-reduced-motion: reduce) { .glide { animation: none; transform: translateX(480px); } }
+      .glide { animation: pass 5s ease-in-out infinite; }
+      @keyframes pass { 0% { transform: translateX(-280px); } 100% { transform: translateX(1200px); } }
+      @media (prefers-reduced-motion: reduce) { .glide { animation: none; transform: translateX(460px); } }
     </style>
   </defs>
-  <rect x="0" y="5.5" width="1200" height="1" fill="#21262d"/>
-  <rect class="glide" x="0" y="5.5" width="240" height="1" fill="url(#sheen)"/>
+  <rect x="0" y="7.5" width="1200" height="1" fill="#1e2533"/>
+  <rect class="glide" x="0" y="7" width="280" height="2" rx="1" fill="url(#beam)"/>
 </svg>

@@ -1,59 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="52" viewBox="0 0 1200 52" role="img" aria-label="Core stack ribbon: Python, TypeScript, Next.js, FastAPI, React, PostgreSQL, RAG, AI Agents, Spring Boot, PyTorch, Docker, Vercel">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-label="Core stack ribbon: Python, TypeScript, Next.js, FastAPI, React, PostgreSQL, AI Agents, RAG, PyTorch, Spring Boot, Docker, Vercel">
   <defs>
     <linearGradient id="fadeL" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0d1117" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#0c0f16" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0c0f16" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="fadeR" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0d1117" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="1"/>
+      <stop offset="0%" stop-color="#0c0f16" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0c0f16" stop-opacity="1"/>
     </linearGradient>
     <clipPath id="railClip">
-      <rect width="1200" height="52" rx="10"/>
+      <rect width="1200" height="56" rx="12"/>
     </clipPath>
     <style>
-      .track { animation: marquee 32s linear infinite; }
-      @keyframes marquee { from { transform: translateX(0px); } to { transform: translateX(-1440px); } }
+      .track { animation: marquee 28s linear infinite; }
+      @keyframes marquee { from { transform: translateX(0px); } to { transform: translateX(-1512px); } }
       @media (prefers-reduced-motion: reduce) { .track { animation: none; } }
     </style>
   </defs>
 
   <g clip-path="url(#railClip)">
-    <rect width="1200" height="52" rx="10" fill="#0d1117"/>
+    <rect width="1200" height="56" fill="#0c0f16"/>
 
-    <g class="track" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" text-anchor="middle">
-      <g transform="translate(0, 12)">
-        <rect x="8" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="60" y="18" fill="#c9d1d9">Python</text>
-        <rect x="128" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="180" y="18" fill="#c9d1d9">TypeScript</text>
-        <rect x="248" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="300" y="18" fill="#c9d1d9">Next.js</text>
-        <rect x="368" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="420" y="18" fill="#c9d1d9">FastAPI</text>
-        <rect x="488" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="540" y="18" fill="#c9d1d9">React</text>
-        <rect x="608" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="660" y="18" fill="#c9d1d9">PostgreSQL</text>
-        <rect x="728" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="780" y="18" fill="#c9d1d9">AI Agents</text>
-        <rect x="848" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="900" y="18" fill="#c9d1d9">RAG</text>
-        <rect x="968" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="1020" y="18" fill="#c9d1d9">PyTorch</text>
-        <rect x="1088" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="1140" y="18" fill="#c9d1d9">Spring Boot</text>
-        <rect x="1208" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="1260" y="18" fill="#c9d1d9">Docker</text>
-        <rect x="1328" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="1380" y="18" fill="#c9d1d9">Vercel</text>
+    <g class="track" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">
+      <!-- Copy 1 (12 pills x 126px = 1512px) -->
+      <g transform="translate(0, 13)">
+        <rect x="6" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="22" cy="15" r="3.5" fill="#3776ab"/><text x="33" y="19" fill="#e2e8f0">Python</text>
+        <rect x="132" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="148" cy="15" r="3.5" fill="#3178c6"/><text x="159" y="19" fill="#e2e8f0">TypeScript</text>
+        <rect x="258" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="274" cy="15" r="3.5" fill="#f8fafc"/><text x="285" y="19" fill="#e2e8f0">Next.js</text>
+        <rect x="384" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="400" cy="15" r="3.5" fill="#10b981"/><text x="411" y="19" fill="#e2e8f0">FastAPI</text>
+        <rect x="510" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="526" cy="15" r="3.5" fill="#22d3ee"/><text x="537" y="19" fill="#e2e8f0">React</text>
+        <rect x="636" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="652" cy="15" r="3.5" fill="#6366f1"/><text x="663" y="19" fill="#e2e8f0">PostgreSQL</text>
+        <rect x="762" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="778" cy="15" r="3.5" fill="#a78bfa"/><text x="789" y="19" fill="#e2e8f0">AI Agents</text>
+        <rect x="888" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="904" cy="15" r="3.5" fill="#10b981"/><text x="915" y="19" fill="#e2e8f0">RAG</text>
+        <rect x="1014" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="1030" cy="15" r="3.5" fill="#f97316"/><text x="1041" y="19" fill="#e2e8f0">PyTorch</text>
+        <rect x="1140" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="1156" cy="15" r="3.5" fill="#4ade80"/><text x="1167" y="19" fill="#e2e8f0">Spring</text>
+        <rect x="1266" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="1282" cy="15" r="3.5" fill="#38bdf8"/><text x="1293" y="19" fill="#e2e8f0">Docker</text>
+        <rect x="1392" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="1408" cy="15" r="3.5" fill="#f8fafc"/><text x="1419" y="19" fill="#e2e8f0">Vercel</text>
       </g>
-      <g transform="translate(1440, 12)">
-        <rect x="8" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="60" y="18" fill="#c9d1d9">Python</text>
-        <rect x="128" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="180" y="18" fill="#c9d1d9">TypeScript</text>
-        <rect x="248" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="300" y="18" fill="#c9d1d9">Next.js</text>
-        <rect x="368" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="420" y="18" fill="#c9d1d9">FastAPI</text>
-        <rect x="488" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="540" y="18" fill="#c9d1d9">React</text>
-        <rect x="608" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="660" y="18" fill="#c9d1d9">PostgreSQL</text>
-        <rect x="728" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="780" y="18" fill="#c9d1d9">AI Agents</text>
-        <rect x="848" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="900" y="18" fill="#c9d1d9">RAG</text>
-        <rect x="968" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="1020" y="18" fill="#c9d1d9">PyTorch</text>
-        <rect x="1088" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="1140" y="18" fill="#c9d1d9">Spring Boot</text>
-        <rect x="1208" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="1260" y="18" fill="#c9d1d9">Docker</text>
-        <rect x="1328" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d"/><text x="1380" y="18" fill="#c9d1d9">Vercel</text>
+      <!-- Copy 2 for seamless loop -->
+      <g transform="translate(1512, 13)">
+        <rect x="6" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="22" cy="15" r="3.5" fill="#3776ab"/><text x="33" y="19" fill="#e2e8f0">Python</text>
+        <rect x="132" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="148" cy="15" r="3.5" fill="#3178c6"/><text x="159" y="19" fill="#e2e8f0">TypeScript</text>
+        <rect x="258" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="274" cy="15" r="3.5" fill="#f8fafc"/><text x="285" y="19" fill="#e2e8f0">Next.js</text>
+        <rect x="384" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="400" cy="15" r="3.5" fill="#10b981"/><text x="411" y="19" fill="#e2e8f0">FastAPI</text>
+        <rect x="510" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="526" cy="15" r="3.5" fill="#22d3ee"/><text x="537" y="19" fill="#e2e8f0">React</text>
+        <rect x="636" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="652" cy="15" r="3.5" fill="#6366f1"/><text x="663" y="19" fill="#e2e8f0">PostgreSQL</text>
+        <rect x="762" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="778" cy="15" r="3.5" fill="#a78bfa"/><text x="789" y="19" fill="#e2e8f0">AI Agents</text>
+        <rect x="888" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="904" cy="15" r="3.5" fill="#10b981"/><text x="915" y="19" fill="#e2e8f0">RAG</text>
+        <rect x="1014" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="1030" cy="15" r="3.5" fill="#f97316"/><text x="1041" y="19" fill="#e2e8f0">PyTorch</text>
+        <rect x="1140" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="1156" cy="15" r="3.5" fill="#4ade80"/><text x="1167" y="19" fill="#e2e8f0">Spring</text>
+        <rect x="1266" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="1282" cy="15" r="3.5" fill="#38bdf8"/><text x="1293" y="19" fill="#e2e8f0">Docker</text>
+        <rect x="1392" y="0" width="114" height="30" rx="8" fill="#131926" stroke="#2a3140"/><circle cx="1408" cy="15" r="3.5" fill="#f8fafc"/><text x="1419" y="19" fill="#e2e8f0">Vercel</text>
       </g>
     </g>
 
-    <rect x="0" y="0" width="76" height="52" fill="url(#fadeL)"/>
-    <rect x="1124" y="0" width="76" height="52" fill="url(#fadeR)"/>
+    <rect x="0" y="0" width="80" height="56" fill="url(#fadeL)"/>
+    <rect x="1120" y="0" width="80" height="56" fill="url(#fadeR)"/>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="51" rx="10" fill="none" stroke="#21262d" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1199" height="55" rx="12" fill="none" stroke="#2a3140" stroke-width="1"/>
 </svg>

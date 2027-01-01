@@ -1,30 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="76" viewBox="0 0 1200 76" role="img" aria-label="Small, verifiable steps · Measure before optimizing · Security by default">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-label="Small, verifiable steps · Measure before optimizing · Security by default">
   <defs>
-    <clipPath id="fc">
-      <rect width="1200" height="76" rx="12"/>
-    </clipPath>
-    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#30363d" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#8b949e" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#30363d" stop-opacity="0"/>
+    <linearGradient id="accentBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#10b981"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="78%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="ribbon1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ribbon2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fc">
+      <rect width="1200" height="92" rx="14"/>
+    </clipPath>
     <style>
-      .glide { animation: pass 6s ease-in-out infinite; }
-      @keyframes pass { 0% { transform: translateX(-260px); } 100% { transform: translateX(1200px); } }
-      @media (prefers-reduced-motion: reduce) { .glide { animation: none; transform: translateX(470px); } }
+      .wave1 { animation: waveDrift 10s linear infinite; }
+      .wave2 { animation: waveDriftRev 13s linear infinite; }
+      .beam { animation: glide 5s ease-in-out infinite; }
+      .pulse { animation: pulseDot 2.8s ease-in-out infinite; }
+      @keyframes waveDrift { from { transform: translateX(0px); } to { transform: translateX(-600px); } }
+      @keyframes waveDriftRev { from { transform: translateX(-600px); } to { transform: translateX(0px); } }
+      @keyframes glide { 0% { transform: translateX(-360px); } 100% { transform: translateX(1200px); } }
+      @keyframes pulseDot { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        .wave1, .wave2, .beam, .pulse { animation: none; }
+      }
     </style>
   </defs>
 
   <g clip-path="url(#fc)">
-    <rect width="1200" height="76" fill="#0d1117"/>
-    <!-- Subtle gliding top sheen -->
-    <rect x="0" y="0" width="1200" height="1" fill="#21262d"/>
-    <rect class="glide" x="0" y="0" width="260" height="1.5" fill="url(#sheen)"/>
+    <rect width="1200" height="92" fill="#0c0f16"/>
 
-    <!-- Strictly centered two-line sign-off -->
-    <text x="600" y="33" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#c9d1d9">SMALL, VERIFIABLE STEPS  ·  MEASURE BEFORE OPTIMIZING  ·  SECURITY BY DEFAULT</text>
-    <text x="600" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8b949e">Aprameya Pattnaik  ·  aprameya-portfolio.vercel.app</text>
+    <!-- Seamless dual animated hairline sine ribbons strictly in bottom 24px (zero jagged spikes, never behind text!) -->
+    <g class="wave1" fill="none" stroke="url(#ribbon1)" stroke-width="1.4">
+      <path d="M0 78 C150 66, 150 86, 300 78 C450 70, 450 66, 600 78 C750 66, 750 86, 900 78 C1050 70, 1050 66, 1200 78 C1350 66, 1350 86, 1500 78 C1650 70, 1650 66, 1800 78"/>
+    </g>
+    <g class="wave2" fill="none" stroke="url(#ribbon2)" stroke-width="1.2">
+      <path d="M0 82 C150 88, 150 68, 300 82 C450 88, 450 68, 600 82 C750 88, 750 68, 900 82 C1050 88, 1050 68, 1200 82 C1350 88, 1350 68, 1500 82 C1650 88, 1650 68, 1800 82"/>
+    </g>
+
+    <!-- Perfectly centered two-line typography with clean breathing room -->
+    <text x="600" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#e2e8f0">SMALL, VERIFIABLE STEPS  ·  MEASURE BEFORE OPTIMIZING  ·  SECURITY BY DEFAULT</text>
+    <text x="600" y="57" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#94a3b8">Aprameya Pattnaik  ·  aprameya-portfolio.vercel.app</text>
+
+    <!-- Subtle symmetric emerald pulse accents -->
+    <circle class="pulse" cx="240" cy="30" r="2.5" fill="#10b981"/>
+    <circle class="pulse" cx="960" cy="30" r="2.5" fill="#818cf8"/>
+
+    <!-- Matching 2px gliding accent beam along bottom edge -->
+    <rect x="0" y="90" width="1200" height="2" fill="#1e2533"/>
+    <rect class="beam" x="0" y="90" width="360" height="2" fill="url(#accentBeam)"/>
   </g>
 
-  <rect x="0.5" y="0.5" width="1199" height="75" rx="12" fill="none" stroke="#30363d" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1199" height="91" rx="14" fill="none" stroke="#2a3140" stroke-width="1"/>
 </svg>
