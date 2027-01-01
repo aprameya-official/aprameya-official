@@ -179,7 +179,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
           <li>Email verification for browser demo + Spring Data JPA / Thymeleaf / MySQL college app</li>
         </ul>
       </details>
-      <a href="https://wardline-aprameya.vercel.app/"><b>Open live app ↗</b></a> · <a href="https://github.com/aprameya-official/Wardline-HMS"><b>Source</b></a>
+      <a href="https://wardline-aprameya.vercel.app/"><b>Open live app ↗</b></a> </a>
     </td>
   </tr>
 
