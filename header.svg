@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Aprameya Pattnaik — Software Developer building AI agents, RAG, and secure systems">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="316" viewBox="0 0 1200 316" role="img" aria-label="Aprameya Pattnaik — Software Developer building AI agents, RAG, and secure systems">
   <defs>
     <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1" fill="#94a3b8" opacity="0.12"/>
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#94a3b8" opacity="0.14"/>
     </pattern>
     <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#10b981"/>
-      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="52%" stop-color="#818cf8"/>
       <stop offset="100%" stop-color="#22d3ee"/>
     </linearGradient>
     <linearGradient id="shimmerBar" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -16,18 +16,18 @@
       <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="glowRight" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.18"/>
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowLeft" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.14"/>
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="clipOuter">
-      <rect width="1200" height="310" rx="18"/>
+      <rect width="1200" height="316" rx="18"/>
     </clipPath>
     <style>
-      .blink { animation: blink 1.05s steps(1, end) infinite; }
+      .blink { animation: blink 1.1s steps(1, end) infinite; }
       .pulse { animation: pulseDot 2.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
       .eq1 { animation: eq 1.1s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom; }
       .eq2 { animation: eq 1.1s ease-in-out 0.25s infinite; transform-box: fill-box; transform-origin: bottom; }
@@ -36,15 +36,15 @@
       .driftR { animation: driftB 11s ease-in-out infinite; }
       .beam { animation: glide 4.8s ease-in-out infinite; }
       .nodeRing { animation: ring 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-      .nodeRing2 { animation: ring 3.2s ease-in-out 0.8s infinite; transform-box: fill-box; transform-origin: center; }
-      .nodeRing3 { animation: ring 3.2s ease-in-out 1.6s infinite; transform-box: fill-box; transform-origin: center; }
+      .nodeRing2 { animation: ring 3.2s ease-in-out 0.9s infinite; transform-box: fill-box; transform-origin: center; }
+      .nodeRing3 { animation: ring 3.2s ease-in-out 1.8s infinite; transform-box: fill-box; transform-origin: center; }
       @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
       @keyframes pulseDot { 0%, 100% { opacity: 0.7; transform: scale(1); } 50% { opacity: 1; transform: scale(1.22); } }
       @keyframes eq { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
-      @keyframes driftA { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(28px, -18px); } }
-      @keyframes driftB { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-24px, 16px); } }
+      @keyframes driftA { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(24px, -16px); } }
+      @keyframes driftB { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-22px, 14px); } }
       @keyframes glide { 0% { transform: translateX(-420px); } 100% { transform: translateX(1200px); } }
-      @keyframes ring { 0%, 100% { opacity: 0; transform: scale(1); } 50% { opacity: 0.55; transform: scale(1.38); } }
+      @keyframes ring { 0%, 100% { opacity: 0; transform: scale(1); } 50% { opacity: 0.5; transform: scale(1.3); } }
       @media (prefers-reduced-motion: reduce) {
         .blink, .pulse, .eq1, .eq2, .eq3, .driftL, .driftR, .beam, .nodeRing, .nodeRing2, .nodeRing3 { animation: none; }
       }
@@ -52,108 +52,144 @@
   </defs>
 
   <g clip-path="url(#clipOuter)">
-    <rect width="1200" height="310" fill="#0c0f16"/>
-    <rect width="1200" height="310" fill="url(#dots)"/>
+    <rect width="1200" height="316" fill="#0c0f16"/>
+    <rect width="1200" height="316" fill="url(#dots)"/>
 
-    <!-- Subtle controlled drifting ambient light -->
+    <!-- Ambient drifting lighting -->
     <circle class="driftL" cx="150" cy="270" r="240" fill="url(#glowLeft)"/>
-    <circle class="driftR" cx="990" cy="110" r="260" fill="url(#glowRight)"/>
+    <circle class="driftR" cx="980" cy="115" r="260" fill="url(#glowRight)"/>
 
     <!-- LEFT: Crisp aligned editorial typography -->
     <g transform="translate(64, 0)">
-      <!-- Eyebrow pill -->
-      <rect x="0" y="48" width="320" height="28" rx="14" fill="#131926" stroke="#2a3140" stroke-width="1"/>
-      <circle class="pulse" cx="18" cy="62" r="4" fill="#10b981"/>
-      <text x="32" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#cbd5e1">AI AGENTS · RAG · SECURE APPS</text>
+      <!-- Eyebrow pill with pulsing emerald dot + crisp vector text -->
+      <rect x="0" y="48" width="298" height="30" rx="15" fill="#131926" stroke="#2a3140" stroke-width="1"/>
+      <circle class="pulse" cx="18" cy="63" r="4" fill="#10b981"/>
+      <text x="32" y="67" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#cbd5e1">AI AGENTS · RAG · SECURE APPS</text>
 
       <!-- Display name -->
-      <text x="-2" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.6" fill="#f8fafc">Aprameya Pattnaik</text>
+      <text x="-2" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.6" fill="#f8fafc">Aprameya Pattnaik</text>
 
-      <!-- Thin animated gradient underline -->
-      <rect x="0" y="152" width="164" height="3" rx="1.5" fill="url(#accentLine)"/>
+      <!-- Crisp gradient accent bar -->
+      <rect x="0" y="156" width="168" height="3" rx="1.5" fill="url(#accentLine)"/>
 
       <!-- Tagline -->
-      <text x="0" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21.5" font-weight="400" fill="#94a3b8">I build AI products that ship — and stay secure.</text>
+      <text x="0" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21.5" font-weight="400" fill="#94a3b8">I build AI products that ship — and stay secure.</text>
 
-      <!-- Clean minimal command line -->
-      <line x1="0" y1="220" x2="620" y2="220" stroke="#1e2533" stroke-width="1"/>
-      <g transform="translate(0, 248)">
-        <text x="0" y="0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600" fill="#10b981">$</text>
-        <text x="18" y="0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#e2e8f0">Software Developer @ Politikos</text>
-        <text x="278" y="0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#475569">·</text>
-        <text x="294" y="0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#94a3b8">Full-Stack + Applied AI</text>
-        <rect class="blink" x="488" y="-11" width="8" height="14" rx="1.5" fill="#10b981"/>
+      <!-- Clean rule -->
+      <line x1="0" y1="226" x2="628" y2="226" stroke="#1e2533" stroke-width="1"/>
+
+      <!-- Single mathematically spaced text node (exact symmetric dot spacing!) -->
+      <g transform="translate(0, 256)">
+        <!-- Mini briefcase/code icon -->
+        <g fill="none" stroke="#10b981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(0, -12)">
+          <polyline points="4 3 1 7 4 11"/>
+          <polyline points="10 3 13 7 10 11"/>
+          <line x1="8" y1="2" x2="6" y2="12"/>
+        </g>
+        <text x="24" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#e2e8f0">Software Developer at <tspan font-weight="700" fill="#f8fafc">Politikos</tspan><tspan fill="#475569">  ·  </tspan><tspan fill="#94a3b8">Full-Stack &amp; Applied AI</tspan><tspan fill="#475569">  ·  </tspan><tspan fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700">_</tspan></text>
       </g>
     </g>
 
-    <!-- RIGHT: Clean symmetrical animated agent pipeline card (zero traffic lights, generous padding) -->
-    <g transform="translate(760, 48)">
-      <rect x="0" y="0" width="376" height="214" rx="16" fill="#111622" fill-opacity="0.92" stroke="#2a3140" stroke-width="1"/>
+    <!-- RIGHT: Modern icon-equipped SYSTEM FLOW architecture card -->
+    <g transform="translate(744, 46)">
+      <rect x="0" y="0" width="392" height="224" rx="16" fill="#111622" fill-opacity="0.94" stroke="#2a3140" stroke-width="1"/>
 
-      <!-- Minimal header inside card -->
-      <text x="22" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#64748b">SYSTEM FLOW</text>
-      <g transform="translate(332, 19)">
+      <!-- Card header with cpu icon + live equalizer -->
+      <g transform="translate(22, 20)">
+        <g fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="2" width="10" height="10" rx="2"/>
+          <line x1="5" y1="0" x2="5" y2="2"/><line x1="9" y1="0" x2="9" y2="2"/>
+          <line x1="5" y1="12" x2="5" y2="14"/><line x1="9" y1="12" x2="9" y2="14"/>
+          <line x1="0" y1="5" x2="2" y2="5"/><line x1="0" y1="9" x2="2" y2="9"/>
+          <line x1="12" y1="5" x2="14" y2="5"/><line x1="12" y1="9" x2="14" y2="9"/>
+        </g>
+        <text x="22" y="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#94a3b8">SYSTEM FLOW</text>
+      </g>
+      <g transform="translate(348, 21)">
         <rect class="eq1" x="0" y="2" width="3" height="10" rx="1.5" fill="#10b981"/>
         <rect class="eq2" x="6" y="0" width="3" height="12" rx="1.5" fill="#818cf8"/>
         <rect class="eq3" x="12" y="3" width="3" height="9" rx="1.5" fill="#22d3ee"/>
       </g>
-      <line x1="22" y1="44" x2="354" y2="44" stroke="#1e2533" stroke-width="1"/>
+      <line x1="22" y1="46" x2="370" y2="46" stroke="#1e2533" stroke-width="1"/>
 
-      <!-- Clean symmetrical bezier edges -->
+      <!-- Smooth bezier tracks -->
       <g fill="none" stroke="#334155" stroke-width="1.5">
-        <path d="M74 112 C110 112, 118 82, 162 82"/>
-        <path d="M74 112 C110 112, 118 142, 162 142"/>
-        <path d="M214 82 C252 82, 258 112, 302 112"/>
-        <path d="M214 142 C252 142, 258 112, 302 112"/>
+        <path d="M84 114 C122 114, 130 82, 168 82"/>
+        <path d="M84 114 C122 114, 130 146, 168 146"/>
+        <path d="M224 82 C262 82, 270 114, 308 114"/>
+        <path d="M224 146 C262 146, 270 114, 308 114"/>
       </g>
 
-      <!-- Animated signal packets gliding cleanly on paths -->
+      <!-- Animated signal packets -->
       <circle r="3.5" fill="#10b981">
-        <animateMotion dur="2.4s" repeatCount="indefinite" path="M74 112 C110 112, 118 82, 162 82"/>
+        <animateMotion dur="2.4s" repeatCount="indefinite" path="M84 114 C122 114, 130 82, 168 82"/>
       </circle>
       <circle r="3.5" fill="#818cf8">
-        <animateMotion dur="2.8s" begin="0.5s" repeatCount="indefinite" path="M74 112 C110 112, 118 142, 162 142"/>
+        <animateMotion dur="2.8s" begin="0.5s" repeatCount="indefinite" path="M84 114 C122 114, 130 146, 168 146"/>
       </circle>
       <circle r="3.5" fill="#22d3ee">
-        <animateMotion dur="2.4s" begin="1.1s" repeatCount="indefinite" path="M214 82 C252 82, 258 112, 302 112"/>
+        <animateMotion dur="2.4s" begin="1.1s" repeatCount="indefinite" path="M224 82 C262 82, 270 114, 308 114"/>
       </circle>
       <circle r="3.5" fill="#10b981">
-        <animateMotion dur="2.8s" begin="1.5s" repeatCount="indefinite" path="M214 142 C252 142, 258 112, 302 112"/>
+        <animateMotion dur="2.8s" begin="1.5s" repeatCount="indefinite" path="M224 146 C262 146, 270 114, 308 114"/>
       </circle>
 
-      <!-- Symmetrical Nodes with breathing rings (plenty of clearance!) -->
-      <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="middle">
-        <!-- Input -->
-        <circle class="nodeRing" cx="56" cy="112" r="20" fill="none" stroke="#10b981" stroke-width="1.2"/>
-        <circle cx="56" cy="112" r="20" fill="#0f1b1d" stroke="#10b981" stroke-width="1.6"/>
-        <text x="56" y="116" fill="#34d399">IN</text>
-
-        <!-- RAG -->
-        <circle class="nodeRing2" cx="188" cy="82" r="20" fill="none" stroke="#818cf8" stroke-width="1.2"/>
-        <rect x="162" y="64" width="52" height="36" rx="10" fill="#161830" stroke="#818cf8" stroke-width="1.6"/>
-        <text x="188" y="86" fill="#c7d2fe">RAG</text>
-
-        <!-- LLM -->
-        <circle class="nodeRing2" cx="188" cy="142" r="20" fill="none" stroke="#22d3ee" stroke-width="1.2"/>
-        <rect x="162" y="124" width="52" height="36" rx="10" fill="#0e1e2b" stroke="#22d3ee" stroke-width="1.6"/>
-        <text x="188" y="146" fill="#a5f3fc">LLM</text>
-
-        <!-- Output / Ship -->
-        <circle class="nodeRing3" cx="320" cy="112" r="20" fill="none" stroke="#10b981" stroke-width="1.2"/>
-        <circle cx="320" cy="112" r="20" fill="#0f1b1d" stroke="#10b981" stroke-width="1.6"/>
-        <text x="320" y="116" fill="#34d399">API</text>
+      <!-- Node 1: INPUT (Terminal/Prompt icon) -->
+      <g transform="translate(36, 92)">
+        <rect class="nodeRing" x="0" y="0" width="48" height="44" rx="12" fill="none" stroke="#10b981" stroke-width="1.2"/>
+        <rect x="0" y="0" width="48" height="44" rx="12" fill="#0f1c1d" stroke="#10b981" stroke-width="1.6"/>
+        <g fill="none" stroke="#34d399" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" transform="translate(15, 13)">
+          <polyline points="2 4 7 9 2 14"/>
+          <line x1="9" y1="14" x2="16" y2="14"/>
+        </g>
+        <text x="24" y="59" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#64748b">INPUT</text>
       </g>
 
-      <!-- Subtle clean caption inside bottom of panel -->
-      <line x1="22" y1="176" x2="354" y2="176" stroke="#1e2533" stroke-width="1"/>
-      <text x="22" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748b">guardrails enabled</text>
-      <text x="354" y="198" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#10b981">● ready</text>
+      <!-- Node 2: RAG (Database icon) -->
+      <g transform="translate(168, 60)">
+        <rect class="nodeRing2" x="0" y="0" width="56" height="44" rx="12" fill="none" stroke="#818cf8" stroke-width="1.2"/>
+        <rect x="0" y="0" width="56" height="44" rx="12" fill="#161830" stroke="#818cf8" stroke-width="1.6"/>
+        <g fill="none" stroke="#c7d2fe" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(19, 13)">
+          <ellipse cx="9" cy="4" rx="7" ry="3"/>
+          <path d="M2 4v5c0 1.66 3.13 3 7 3s7-1.34 7-3V4"/>
+          <path d="M2 9v5c0 1.66 3.13 3 7 3s7-1.34 7-3V9"/>
+        </g>
+        <text x="28" y="58" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#64748b">RAG</text>
+      </g>
+
+      <!-- Node 3: LLM (Sparkle icon) -->
+      <g transform="translate(168, 124)">
+        <rect class="nodeRing2" x="0" y="0" width="56" height="44" rx="12" fill="none" stroke="#22d3ee" stroke-width="1.2"/>
+        <rect x="0" y="0" width="56" height="44" rx="12" fill="#0e1e2b" stroke="#22d3ee" stroke-width="1.6"/>
+        <path fill="none" stroke="#a5f3fc" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(19, 13)" d="M9 1l1.8 5.2L16 8l-5.2 1.8L9 15l-1.8-5.2L2 8l5.2-1.8L9 1z"/>
+        <text x="28" y="58" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#64748b">AGENT</text>
+      </g>
+
+      <!-- Node 4: SHIP (Shield-check icon) -->
+      <g transform="translate(308, 92)">
+        <rect class="nodeRing3" x="0" y="0" width="48" height="44" rx="12" fill="none" stroke="#10b981" stroke-width="1.2"/>
+        <rect x="0" y="0" width="48" height="44" rx="12" fill="#0f1c1d" stroke="#10b981" stroke-width="1.6"/>
+        <g fill="none" stroke="#34d399" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" transform="translate(15, 13)">
+          <path d="M9 1l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V4l7-3z"/>
+          <polyline points="6 9 8.2 11.2 12.2 7"/>
+        </g>
+        <text x="24" y="59" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#64748b">SHIP</text>
+      </g>
+
+      <!-- Clean footer bar inside card -->
+      <line x1="22" y1="186" x2="370" y2="186" stroke="#1e2533" stroke-width="1"/>
+      <g transform="translate(22, 200)">
+        <path fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(0, -1)" d="M6 1L1 3v3.5c0 3 2.2 5.2 5 6 2.8-.8 5-3 5-6V3L6 1z"/>
+        <text x="18" y="9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748b">guardrails enabled</text>
+      </g>
+      <circle class="pulse" cx="322" cy="205" r="3" fill="#10b981"/>
+      <text x="331" y="209" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#10b981">ready</text>
     </g>
 
     <!-- Bottom clean animated accent beam -->
-    <rect x="0" y="307" width="1200" height="3" fill="#1e2533"/>
-    <rect class="beam" x="0" y="307" width="420" height="3" fill="url(#shimmerBar)"/>
+    <rect x="0" y="313" width="1200" height="3" fill="#1e2533"/>
+    <rect class="beam" x="0" y="313" width="420" height="3" fill="url(#shimmerBar)"/>
   </g>
 
-  <rect x="0.5" y="0.5" width="1199" height="309" rx="18" fill="none" stroke="#2a3140" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1199" height="315" rx="18" fill="none" stroke="#2a3140" stroke-width="1"/>
 </svg>

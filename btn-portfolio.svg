@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="44" viewBox="0 0 232 44" role="img" aria-label="Portfolio — aprameya-portfolio.vercel.app">
+  <rect x="0.5" y="0.5" width="231" height="43" rx="11" fill="#131926" stroke="#2a3140"/>
+  <rect x="10" y="9" width="26" height="26" rx="7" fill="#0f2321" stroke="#10b981" stroke-opacity="0.45"/>
+  <!-- Crisp Globe icon -->
+  <g fill="none" stroke="#34d399" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(15, 14)">
+    <circle cx="8" cy="8" r="6.5"/>
+    <line x1="1.5" y1="8" x2="14.5" y2="8"/>
+    <path d="M8 1.5a10 10 0 0 1 0 13a10 10 0 0 1 0-13z"/>
+  </g>
+  <text x="46" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#64748b">PORTFOLIO</text>
+  <text x="46" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">aprameya-portfolio</text>
+  <!-- External arrow -->
+  <g fill="none" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(206, 16)">
+    <path d="M2 10L10 2M4 2h6v6"/>
+  </g>
+</svg>

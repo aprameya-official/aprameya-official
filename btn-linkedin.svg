@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="44" viewBox="0 0 232 44" role="img" aria-label="LinkedIn — aprameyapattnaik">
+  <rect x="0.5" y="0.5" width="231" height="43" rx="11" fill="#131926" stroke="#2a3140"/>
+  <rect x="10" y="9" width="26" height="26" rx="7" fill="#0d2238" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <!-- Crisp official LinkedIn 'in' mark -->
+  <g fill="#38bdf8" transform="translate(15, 14)">
+    <circle cx="3" cy="3" r="1.45"/>
+    <rect x="1.75" y="5.8" width="2.5" height="8" rx="0.4"/>
+    <path d="M6.4 5.8h2.4v1.15c.55-.85 1.55-1.35 2.75-1.35 2.1 0 3.25 1.3 3.25 3.6v4.6h-2.5V9.8c0-1.2-.5-1.95-1.55-1.95-1.1 0-1.85.78-1.85 2.05v3.9H6.4V5.8z"/>
+  </g>
+  <text x="46" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#64748b">LINKEDIN</text>
+  <text x="46" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#f1f5f9">in/aprameyapattnaik</text>
+  <g fill="none" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="translate(206, 16)">
+    <path d="M2 10L10 2M4 2h6v6"/>
+  </g>
+</svg>
