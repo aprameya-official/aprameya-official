@@ -247,7 +247,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
 <br/>
 
 | Area | Skills &amp; Tools |
-| :![section divider](./divider.svg?v=7) | :![section divider](./divider.svg?v=7) |
+| :-- | :-- |
 | **Languages** | Python, TypeScript, JavaScript (ES6+), Java, SQL, HTML5, CSS3 |
 | **Front end** | React, Next.js, Preact, Tailwind CSS, Framer Motion, Three.js |
 | **Back end** | Node.js, FastAPI, Express, Spring Boot, Spring Security, REST APIs |
@@ -261,7 +261,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
 <summary><b>More tools for development, security, motion &amp; integrations</b></summary>
 
 | Area | Skills &amp; Tools |
-| :![section divider](./divider.svg?v=7) | :![section divider](./divider.svg?v=7) |
+| :-- | :-- |
 | Development | Git, GitHub, GitLab, VS Code, MySQL Workbench |
 | Background jobs &amp; APIs | Inngest, webhooks, GraphQL, server-sent events, Zod |
 | Sign-in &amp; security | Better Auth, OAuth, passkeys, Supabase Auth, Neon Auth, Arcjet, Cloudflare Turnstile |
