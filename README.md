@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://aprameya-portfolio.vercel.app/"><img src="./btn-portfolio.svg?v=7" alt="Portfolio — aprameya-portfolio.vercel.app" /></a>&nbsp;<a href="https://www.linkedin.com/in/aprameyapattnaik/"><img src="./btn-linkedin.svg?v=7" alt="LinkedIn — in/aprameyapattnaik" /></a>&nbsp;<a href="https://dev.to/apremeya"><img src="./btn-dev.svg?v=7" alt="DEV Profile — Hacktoberfest 2020 &amp; 2021" /></a>
+<a href="https://aprameya-pattnaik.vercel.app/"><img src="./btn-portfolio.svg?v=8" alt="Portfolio — aprameya-pattnaik.vercel.app" /></a>&nbsp;<a href="https://www.linkedin.com/in/aprameyapattnaik/"><img src="./btn-linkedin.svg?v=7" alt="LinkedIn — in/aprameyapattnaik" /></a>&nbsp;<a href="https://dev.to/apremeya"><img src="./btn-dev.svg?v=7" alt="DEV Profile — Hacktoberfest 2020 &amp; 2021" /></a>
 
 </div>
 
@@ -37,12 +37,12 @@ Fresh live captures of every deployed app — expand any card's highlights for t
 <table>
   <tr>
     <td width="400" valign="top">
-      <a href="https://logic-arena-chi.vercel.app/">
+      <a href="https://logicarena.vercel.app/">
         <img src="./previews/logic-arena-scroll.gif?v=9" width="390" alt="Logic Arena scrolling homepage preview" />
       </a>
     </td>
     <td valign="top">
-      <h3><a href="https://logic-arena-chi.vercel.app/">Logic Arena ↗</a></h3>
+      <h3><a href="https://logicarena.vercel.app/">Logic Arena ↗</a></h3>
       <p>Unified Computer Science learning platform organized as a calm, sequential <b>6-stage roadmap</b> — from Programming Foundations to System Design.</p>
       <p>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
@@ -62,18 +62,18 @@ Fresh live captures of every deployed app — expand any card's highlights for t
           <li>Isolated multi-language execution backend &amp; role-protected Admin Curriculum Studio</li>
         </ul>
       </details>
-      <a href="https://logic-arena-chi.vercel.app/"><b>Open live app ↗</b></a>
+      <a href="https://logicarena.vercel.app/"><b>Open live app ↗</b></a>
     </td>
   </tr>
 
   <tr>
     <td width="400" valign="top">
-      <a href="https://ats-precision.vercel.app/">
+      <a href="https://atsprecision.vercel.app/">
         <img src="./previews/ats-precision-scroll.gif?v=9" width="390" alt="ATS Precision scrolling preview" />
       </a>
     </td>
     <td valign="top">
-      <h3><a href="https://ats-precision.vercel.app/">ATS Precision ↗</a></h3>
+      <h3><a href="https://atsprecision.vercel.app/">ATS Precision ↗</a></h3>
       <p>Résumé review &amp; job-match studio that scores PDF, Word, text, and scanned résumés against up to <b>5 target job descriptions</b>.</p>
       <p>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
@@ -91,18 +91,18 @@ Fresh live captures of every deployed app — expand any card's highlights for t
           <li>Phone/email masking by default before optional AI review + optional private drafts</li>
         </ul>
       </details>
-      <a href="https://ats-precision.vercel.app/"><b>Open live app ↗</b></a>
+      <a href="https://atsprecision.vercel.app/"><b>Open live app ↗</b></a>
     </td>
   </tr>
 
   <tr>
     <td width="400" valign="top">
-      <a href="https://textcraftpro-pi.vercel.app/">
+      <a href="https://textcraftpro-app.vercel.app/">
         <img src="./previews/textcraftpro-scroll.gif?v=9" width="390" alt="TextCraftPro scrolling preview" />
       </a>
     </td>
     <td valign="top">
-      <h3><a href="https://textcraftpro-pi.vercel.app/">TextCraftPro ↗</a></h3>
+      <h3><a href="https://textcraftpro-app.vercel.app/">TextCraftPro ↗</a></h3>
       <p>Editorial AI writing workspace that turns scanned pages into editable drafts, compares rewrites, and guards factual details.</p>
       <p>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
@@ -120,18 +120,18 @@ Fresh live captures of every deployed app — expand any card's highlights for t
           <li>Scan-to-text OCR, draft presets, Word/text export &amp; optional private cloud drafts</li>
         </ul>
       </details>
-      <a href="https://textcraftpro-pi.vercel.app/"><b>Open live app ↗</b></a>
+      <a href="https://textcraftpro-app.vercel.app/"><b>Open live app ↗</b></a>
     </td>
   </tr>
 
   <tr>
     <td width="400" valign="top">
-      <a href="https://smartbookmark-aprameya.vercel.app/">
+      <a href="https://smartbookmark.vercel.app/">
         <img src="./previews/smartbookmark-scroll.gif?v=9" width="390" alt="SmartBookmark scrolling preview" />
       </a>
     </td>
     <td valign="top">
-      <h3><a href="https://smartbookmark-aprameya.vercel.app/">SmartBookmark ↗</a></h3>
+      <h3><a href="https://smartbookmark.vercel.app/">SmartBookmark ↗</a></h3>
       <p>Fast bookmark manager for saving, organizing, backing up, and syncing links across devices with a companion browser extension.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
@@ -149,18 +149,18 @@ Fresh live captures of every deployed app — expand any card's highlights for t
           <li>Real-time cross-tab sync backed by Neon Auth &amp; PostgreSQL (no-login sample library included)</li>
         </ul>
       </details>
-      <a href="https://smartbookmark-aprameya.vercel.app/"><b>Open live app ↗</b></a>
+      <a href="https://smartbookmark.vercel.app/"><b>Open live app ↗</b></a>
     </td>
   </tr>
 
   <tr>
     <td width="400" valign="top">
-      <a href="https://wardline-aprameya.vercel.app/">
+      <a href="https://wardlinehms.vercel.app/">
         <img src="./previews/wardline-scroll.gif?v=9" width="390" alt="Wardline HMS scrolling preview" />
       </a>
     </td>
     <td valign="top">
-      <h3><a href="https://wardline-aprameya.vercel.app/">Wardline HMS ↗</a></h3>
+      <h3><a href="https://wardlinehms.vercel.app/">Wardline HMS ↗</a></h3>
       <p>Clinic scheduling &amp; hospital operations suite pairing a Neon-backed browser demo with a Java 17 / Spring Boot college application.</p>
       <p>
         <img src="https://img.shields.io/badge/Preact-673AB8?style=flat-square&logo=preact&logoColor=white" alt="Preact" />
@@ -179,7 +179,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
           <li>Email verification for browser demo + Spring Data JPA / Thymeleaf / MySQL college app</li>
         </ul>
       </details>
-      <a href="https://wardline-aprameya.vercel.app/"><b>Open live app ↗</b></a>
+      <a href="https://wardlinehms.vercel.app/"><b>Open live app ↗</b></a>
     </td>
   </tr>
 
@@ -212,12 +212,12 @@ Fresh live captures of every deployed app — expand any card's highlights for t
 
   <tr>
     <td width="400" valign="top">
-      <a href="https://aprameya-portfolio.vercel.app/">
+      <a href="https://aprameya-pattnaik.vercel.app/">
         <img src="./previews/portfolio-scroll.gif?v=9" width="390" alt="Aprameya Pattnaik personal portfolio scrolling preview" />
       </a>
     </td>
     <td valign="top">
-      <h3><a href="https://aprameya-portfolio.vercel.app/">Personal Portfolio ↗</a></h3>
+      <h3><a href="https://aprameya-pattnaik.vercel.app/">Personal Portfolio ↗</a></h3>
       <p>Interactive developer showcase featuring a reduced-motion-friendly <b>3D dancing penguin</b> hero and floating command nav.</p>
       <p>
         <img src="https://img.shields.io/badge/Preact-673AB8?style=flat-square&logo=preact&logoColor=white" alt="Preact" />
@@ -233,7 +233,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
           <li>Static HTML output for Vercel with EmailJS contact form integration</li>
         </ul>
       </details>
-      <a href="https://aprameya-portfolio.vercel.app/"><b>Open site ↗</b></a> · <a href="https://github.com/aprameya-official/PersonalPortfolio"><b>Source</b></a>
+      <a href="https://aprameya-pattnaik.vercel.app/"><b>Open site ↗</b></a> · <a href="https://github.com/aprameya-official/PersonalPortfolio"><b>Source</b></a>
     </td>
   </tr>
 </table>
@@ -287,5 +287,5 @@ Accepted contributor in **2020** and **2021** — swag earned, DEV badges awarde
 
 <p align="center">
   <sub><b>Aprameya Pattnaik</b> &nbsp;·&nbsp; Small, verifiable steps &nbsp;·&nbsp; Measure before optimizing &nbsp;·&nbsp; Security by default</sub><br/>
-  <sub><a href="https://aprameya-portfolio.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/aprameyapattnaik/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://dev.to/apremeya">DEV</a> &nbsp;·&nbsp; <a href="https://github.com/aprameya-official">GitHub</a></sub>
+  <sub><a href="https://aprameya-pattnaik.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/aprameyapattnaik/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://dev.to/apremeya">DEV</a> &nbsp;·&nbsp; <a href="https://github.com/aprameya-official">GitHub</a></sub>
 </p>
