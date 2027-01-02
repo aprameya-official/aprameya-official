@@ -32,13 +32,13 @@ AI app and website builder that turns plain-language ideas into working web and 
 
 ## Live Products & Engineering Labs
 
-Fresh live captures of every deployed app — expand any card's highlights for the full feature breakdown.
+Fresh live captures of every deployed app — click **Preview full page** on any card to watch its full landing page scroll, or expand **Key features** for the breakdown.
 
 <table>
   <tr>
     <td width="400" valign="top">
       <a href="https://logicarena.vercel.app/">
-        <img src="./previews/logic-arena-scroll.webp?v=1" width="390" alt="Logic Arena scrolling homepage preview" />
+        <img src="./previews/logic-arena-hero.webp?v=1" width="390" alt="Logic Arena homepage preview" />
       </a>
     </td>
     <td valign="top">
@@ -62,6 +62,11 @@ Fresh live captures of every deployed app — expand any card's highlights for t
           <li>Isolated multi-language execution backend &amp; role-protected Admin Curriculum Studio</li>
         </ul>
       </details>
+      <details>
+        <summary><b>Preview full page</b></summary>
+        <br/>
+        <a href="https://logicarena.vercel.app/"><img src="./previews/logic-arena-scroll.webp?v=1" width="440" alt="Logic Arena full-page scrolling preview" /></a>
+      </details>
       <a href="https://logicarena.vercel.app/"><b>Open live app ↗</b></a>
     </td>
   </tr>
@@ -69,7 +74,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://atsprecision.vercel.app/">
-        <img src="./previews/ats-precision-scroll.webp?v=1" width="390" alt="ATS Precision scrolling preview" />
+        <img src="./previews/ats-precision-hero.webp?v=1" width="390" alt="ATS Precision homepage preview" />
       </a>
     </td>
     <td valign="top">
@@ -91,6 +96,11 @@ Fresh live captures of every deployed app — expand any card's highlights for t
           <li>Phone/email masking by default before optional AI review + optional private drafts</li>
         </ul>
       </details>
+      <details>
+        <summary><b>Preview full page</b></summary>
+        <br/>
+        <a href="https://atsprecision.vercel.app/"><img src="./previews/ats-precision-scroll.webp?v=1" width="440" alt="ATS Precision full-page scrolling preview" /></a>
+      </details>
       <a href="https://atsprecision.vercel.app/"><b>Open live app ↗</b></a>
     </td>
   </tr>
@@ -98,7 +108,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://textcraftpro-app.vercel.app/">
-        <img src="./previews/textcraftpro-scroll.webp?v=1" width="390" alt="TextCraftPro scrolling preview" />
+        <img src="./previews/textcraftpro-hero.webp?v=1" width="390" alt="TextCraftPro homepage preview" />
       </a>
     </td>
     <td valign="top">
@@ -120,6 +130,11 @@ Fresh live captures of every deployed app — expand any card's highlights for t
           <li>Scan-to-text OCR, draft presets, Word/text export &amp; optional private cloud drafts</li>
         </ul>
       </details>
+      <details>
+        <summary><b>Preview full page</b></summary>
+        <br/>
+        <a href="https://textcraftpro-app.vercel.app/"><img src="./previews/textcraftpro-scroll.webp?v=1" width="440" alt="TextCraftPro full-page scrolling preview" /></a>
+      </details>
       <a href="https://textcraftpro-app.vercel.app/"><b>Open live app ↗</b></a>
     </td>
   </tr>
@@ -127,7 +142,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://smartbookmark.vercel.app/">
-        <img src="./previews/smartbookmark-scroll.webp?v=1" width="390" alt="SmartBookmark scrolling preview" />
+        <img src="./previews/smartbookmark-hero.webp?v=1" width="390" alt="SmartBookmark homepage preview" />
       </a>
     </td>
     <td valign="top">
@@ -149,6 +164,11 @@ Fresh live captures of every deployed app — expand any card's highlights for t
           <li>Real-time cross-tab sync backed by Neon Auth &amp; PostgreSQL (no-login sample library included)</li>
         </ul>
       </details>
+      <details>
+        <summary><b>Preview full page</b></summary>
+        <br/>
+        <a href="https://smartbookmark.vercel.app/"><img src="./previews/smartbookmark-scroll.webp?v=1" width="440" alt="SmartBookmark full-page scrolling preview" /></a>
+      </details>
       <a href="https://smartbookmark.vercel.app/"><b>Open live app ↗</b></a>
     </td>
   </tr>
@@ -156,7 +176,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://wardlinehms.vercel.app/">
-        <img src="./previews/wardline-scroll.webp?v=1" width="390" alt="Wardline HMS scrolling preview" />
+        <img src="./previews/wardline-hero.webp?v=1" width="390" alt="Wardline HMS homepage preview" />
       </a>
     </td>
     <td valign="top">
@@ -179,6 +199,11 @@ Fresh live captures of every deployed app — expand any card's highlights for t
           <li>Email verification for browser demo + Spring Data JPA / Thymeleaf / MySQL college app</li>
         </ul>
       </details>
+      <details>
+        <summary><b>Preview full page</b></summary>
+        <br/>
+        <a href="https://wardlinehms.vercel.app/"><img src="./previews/wardline-scroll.webp?v=1" width="440" alt="Wardline HMS full-page scrolling preview" /></a>
+      </details>
       <a href="https://wardlinehms.vercel.app/"><b>Open live app ↗</b></a>
     </td>
   </tr>
@@ -186,7 +211,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://odia-clinical-ner.vercel.app/">
-        <img src="./previews/odia-clinical-ner-scroll.webp?v=1" width="390" alt="Odia Clinical NER scrolling preview" />
+        <img src="./previews/odia-clinical-ner-hero.webp?v=1" width="390" alt="Odia Clinical NER homepage preview" />
       </a>
     </td>
     <td valign="top">
@@ -206,6 +231,11 @@ Fresh live captures of every deployed app — expand any card's highlights for t
           <li>June 2025 team study report (6,980 sentences / 87,517 tokens) comparing IndicBERT, MuRIL &amp; XLM-RoBERTa-large (0.89 F1)</li>
         </ul>
       </details>
+      <details>
+        <summary><b>Preview full page</b></summary>
+        <br/>
+        <a href="https://odia-clinical-ner.vercel.app/"><img src="./previews/odia-clinical-ner-scroll.webp?v=1" width="440" alt="Odia Clinical NER full-page scrolling preview" /></a>
+      </details>
       <a href="https://odia-clinical-ner.vercel.app/"><b>Open live app ↗</b></a> · <a href="https://github.com/aprameya-official/Odia-Clinical-NER"><b>Source</b></a>
     </td>
   </tr>
@@ -213,7 +243,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://aprameya-pattnaik.vercel.app/">
-        <img src="./previews/portfolio-scroll.webp?v=1" width="390" alt="Aprameya Pattnaik personal portfolio scrolling preview" />
+        <img src="./previews/portfolio-hero.webp?v=1" width="390" alt="Aprameya Pattnaik personal portfolio homepage preview" />
       </a>
     </td>
     <td valign="top">
@@ -232,6 +262,11 @@ Fresh live captures of every deployed app — expand any card's highlights for t
           <li>Floating pill nav, <code>Ctrl+K</code> switcher, dark/light theme &amp; responsive touch targets</li>
           <li>Static HTML output for Vercel with EmailJS contact form integration</li>
         </ul>
+      </details>
+      <details>
+        <summary><b>Preview full page</b></summary>
+        <br/>
+        <a href="https://aprameya-pattnaik.vercel.app/"><img src="./previews/portfolio-scroll.webp?v=1" width="440" alt="Personal Portfolio full-page scrolling preview" /></a>
       </details>
       <a href="https://aprameya-pattnaik.vercel.app/"><b>Open site ↗</b></a> · <a href="https://github.com/aprameya-official/PersonalPortfolio"><b>Source</b></a>
     </td>
