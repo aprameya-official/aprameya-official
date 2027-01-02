@@ -38,7 +38,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://logicarena.vercel.app/">
-        <img src="./previews/logic-arena-scroll.gif?v=9" width="390" alt="Logic Arena scrolling homepage preview" />
+        <img src="./previews/logic-arena-scroll.webp?v=1" width="390" alt="Logic Arena scrolling homepage preview" />
       </a>
     </td>
     <td valign="top">
@@ -69,7 +69,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://atsprecision.vercel.app/">
-        <img src="./previews/ats-precision-scroll.gif?v=9" width="390" alt="ATS Precision scrolling preview" />
+        <img src="./previews/ats-precision-scroll.webp?v=1" width="390" alt="ATS Precision scrolling preview" />
       </a>
     </td>
     <td valign="top">
@@ -98,7 +98,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://textcraftpro-app.vercel.app/">
-        <img src="./previews/textcraftpro-scroll.gif?v=9" width="390" alt="TextCraftPro scrolling preview" />
+        <img src="./previews/textcraftpro-scroll.webp?v=1" width="390" alt="TextCraftPro scrolling preview" />
       </a>
     </td>
     <td valign="top">
@@ -127,7 +127,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://smartbookmark.vercel.app/">
-        <img src="./previews/smartbookmark-scroll.gif?v=9" width="390" alt="SmartBookmark scrolling preview" />
+        <img src="./previews/smartbookmark-scroll.webp?v=1" width="390" alt="SmartBookmark scrolling preview" />
       </a>
     </td>
     <td valign="top">
@@ -156,7 +156,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://wardlinehms.vercel.app/">
-        <img src="./previews/wardline-scroll.gif?v=9" width="390" alt="Wardline HMS scrolling preview" />
+        <img src="./previews/wardline-scroll.webp?v=1" width="390" alt="Wardline HMS scrolling preview" />
       </a>
     </td>
     <td valign="top">
@@ -186,7 +186,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://odia-clinical-ner.vercel.app/">
-        <img src="./previews/odia-clinical-ner-scroll.gif?v=9" width="390" alt="Odia Clinical NER scrolling preview" />
+        <img src="./previews/odia-clinical-ner-scroll.webp?v=1" width="390" alt="Odia Clinical NER scrolling preview" />
       </a>
     </td>
     <td valign="top">
@@ -213,7 +213,7 @@ Fresh live captures of every deployed app — expand any card's highlights for t
   <tr>
     <td width="400" valign="top">
       <a href="https://aprameya-pattnaik.vercel.app/">
-        <img src="./previews/portfolio-scroll.gif?v=9" width="390" alt="Aprameya Pattnaik personal portfolio scrolling preview" />
+        <img src="./previews/portfolio-scroll.webp?v=1" width="390" alt="Aprameya Pattnaik personal portfolio scrolling preview" />
       </a>
     </td>
     <td valign="top">
